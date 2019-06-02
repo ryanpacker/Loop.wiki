@@ -3,7 +3,7 @@
 The purpose of this doc is to help me remember what I'm trying to do in Loop. Because I often work in bursts and then can't return for months at a time, it's difficult to remember what I've done or what I'm trying to do. Hopefully this doc will help. My goal will be to write down what I'm planning to do before doing it, and then update what I've accomplished before I put the project back on the shelf.
 
 ## Overall Goals for my efforts
-I'm not sure yet, but here are some ideas. I want to be able to:
+Goals are evolving, but I want to be able to:
 
  - debug any issues that may come up
  - select features from different branches and easily combine them
@@ -13,21 +13,18 @@ I'm not sure yet, but here are some ideas. I want to be able to:
  - eventually commit significant features or bug fixes to help advance the overall project
 
 ## Branching, Tagging, Versioning, and Releasing Strategy
-In my Loop repo, I will have the Master and dev branches from [LoopKit](https://github.com/LoopKit)/**[Loop](https://github.com/LoopKit/Loop)** and jojo from [Kdisimone](https://github.com/Kdisimone)/**[Loop](https://github.com/Kdisimone/Loop)**. I will leave these branches unmodified as local reflections of the respective upstream remotes. I believe I need/want these branches separate from my own work solely for the purpose of tagging releases. I could alternatively capture the hash(?) of a given state and capture those here or elsewhere.  
+In my Loop repo, I will have the Master and dev branches from [LoopKit](https://github.com/LoopKit)/**[Loop](https://github.com/LoopKit/Loop)** and jojo from [Kdisimone](https://github.com/Kdisimone)/**[Loop](https://github.com/Kdisimone/Loop)**. I will leave these branches unmodified as local reflections of the respective upstream remotes. I believe I need/want these branches separate from my own work solely for the purpose of tagging releases. I could alternatively capture the hash of a given state and capture those here or elsewhere.  
 
 Anytime I branch to make customizations specific to Ella, I will name the branch `{original branch}-ella`. For example: `jojo` becomes `jojo-ella`. If I'm working on specific features or testing, I will create another branch.
 
 Every time I build and deploy, I will update the version in info.plist and create a new tag. The version tag will match Loop's but will append an additional ".x" for my uses as well as a "-ella" -- for example, if the upstream version is `1.10.0dev-jojo`, my version string will be `1.10.0.{n}dev-jojo-ella` in Loop and the Git tag will be `v1.10.0.{n}dev-jojo-ella`.
 
-I will not download Loop outside of Git.
-
-### Questions
+### Questions/Things to look into
 - Do I need the omnipod-testing branch?
   - Not right now. I won't add any branches to my repo that I don't have a clear need to have locally.
 - Why does github show my LoopKit/Loop Master as being 32 commits behind, but then shows no differences on compare?
-- How should I compare two remote branches? And how would I ask if a branch is up-to-date with the upstream?
 - How do I properly make FileMerge the diff tool of choice?
-- How do I delete all the unused and unwanted tags on origin? (see cheatsheet below... you can you the )
+- Should I delete all the unused and unwanted tags locally and on Github?
 
 ## Git commands
 ### Cheatsheet
@@ -71,11 +68,10 @@ $ git push origin --tags
 - ~~cleanup this doc to reflect work from today (5/23/19)~~
 - ~~update branching and tagging strategy to reflect new thoughts~~
 
-### Task Log (probably a better name for this)
+### Work Log
 
 ##### 2 June 2019
 - Finish describing the learning process on github wiki
-
 
 ##### 31 May 2019
 - Add a bunch of logging to follow what's happening in DoseMath
@@ -107,8 +103,6 @@ $ git push origin --tags
   $ git tag v1.10.0.2dev-jojo-ella
   $ git push origin
   ```
-
-
 ##### 27 May 2019
 - Step through the tempbasal code line by line to understand every line perfectly
 
