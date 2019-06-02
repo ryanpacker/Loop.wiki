@@ -1,1 +1,1 @@
-Welcome to the Loop wiki!
+I'm going to experiment with leveraging the wiki to keep track of different ideas. Nothing that would amount to a real home page is required at this point, but here we are. 
