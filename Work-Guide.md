@@ -69,6 +69,17 @@ $ git push origin --tags
 - ~~update branching and tagging strategy to reflect new thoughts~~
 
 ### Work Log
+- Will be moving to latest dev branch and abandoning jojo
+- checkout dev, create dev-ella branch, update versioning, customize including new icon
+```bash
+  $ git checkout -b dev upstream/dev
+  $ git pull upstream dev
+  $ git checkout dev-ella
+  $ git push origin dev-ella
+  ```
+- Created new Illustrator file (Loop Icon Ideas.ai) and then save final to loop-icon.ai and export png
+- Used [makeappicon.com](https://makeappicon.com/) to build latest icon
+
 
 ##### 2 June 2019
 - Finish describing the learning process on github wiki
